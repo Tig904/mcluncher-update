@@ -1,7 +1,7 @@
 {
   "latest": "1.0.0",
-  "minSupport": "1.0.0",
-  "url": "https://github.com/Tig904/mcluncher-update",
-  "notes": "修复了已知bug",
+  "minSupport": "1.0.1",
+  "url": "https://tig904.github.io/mcluncher/",
+  "notes": "修复了液态玻璃",
   "force": false,
 }
